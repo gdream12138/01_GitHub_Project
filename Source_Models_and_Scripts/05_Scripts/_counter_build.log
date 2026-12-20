@@ -1,0 +1,10 @@
+00:00.828  blend            | Read blend: "D:\CS423期末项目资源\01_Blender\便利店_Store.blend"
+D:\CS423期末项目资源\05_Scripts\build_counter.py:58: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:26.640  render           | Saved: 'D:\CS423期末项目资源\06_Preview\counter_01_近景.png'
+00:54.390  render           | Saved: 'D:\CS423期末项目资源\06_Preview\counter_02_店员视角.png'
+信息: 已另存为 "便利店_Store.blend"
+COUNTER_SUMMARY_JSON {"objects": 39, "triangles": 828, "counter_height": 0.9500000000000001}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit

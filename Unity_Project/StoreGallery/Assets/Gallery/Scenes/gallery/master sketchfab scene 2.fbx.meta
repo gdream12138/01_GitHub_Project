@@ -1,0 +1,335 @@
+fileFormatVersion: 2
+guid: afe8ac30604bc074f9c9aba56a52483f
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Loveknot Manual Bake
+    second: {fileID: 2100000, guid: 6178dc67791ac344eaf9b1ecbf8eb5df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #3394
+    second: {fileID: 2100000, guid: 2983b2660b52ae74e8100050d96c804a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #3550
+    second: {fileID: 2100000, guid: a0163a315c603594d8a941bf2df93b0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #3993
+    second: {fileID: 2100000, guid: 73926f7826b38974a88e71fa6e991e21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #4028
+    second: {fileID: 2100000, guid: f9572e63e79700c49902e019abac2b71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #4040
+    second: {fileID: 2100000, guid: 32f8ca49dc4a0274ca8c429c97b24929, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #4195
+    second: {fileID: 2100000, guid: c1885374483660a4a8aeac77e65a27fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #49
+    second: {fileID: 2100000, guid: 4227b40fb1147a941a1087bf1cd47123, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #585
+    second: {fileID: 2100000, guid: b6ef3556c4eead2458cfb35543c2434a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walls
+    second: {fileID: 2100000, guid: 7dca4b536bd1d1b4ba82ee0d124d3af0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walls a
+    second: {fileID: 2100000, guid: 1b2dd4e16abc6d2449728b5efae1c357, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: XXX DO NOT RENDER
+    second: {fileID: 2100000, guid: 0b20839addae0e64e89448ec7d7a28b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: aston manual bake
+    second: {fileID: 2100000, guid: 8ff14a6f1e09c584e8d59ba7257bfb4c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: baked_curtain
+    second: {fileID: 2100000, guid: 614ec725b97b5bb43bf36022d4743124, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: boat manual bake
+    second: {fileID: 2100000, guid: a72d9a5dd8c0a5e4aae7c391e081c251, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: butterfly-baked
+    second: {fileID: 2100000, guid: 48a32807700b1ac40acac97adda983d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: corridor volume
+    second: {fileID: 2100000, guid: 6e46d945a75938242857131b2f771437, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: curtain rail
+    second: {fileID: 2100000, guid: b79cffcc8cf907840b9cf193dd8847e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: door manual bake
+    second: {fileID: 2100000, guid: ae9e20f1eb6bbb44d839a2a571c20a40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dream catcher
+    second: {fileID: 2100000, guid: 12145cd2477782e40b04c0ca2ed2a160, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: eddie manuel bake
+    second: {fileID: 2100000, guid: ee42423c42f508c49b9f53f161ee183c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: end frame manual bake
+    second: {fileID: 2100000, guid: f7d9f228456db5b4da82bcc4278de91a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: holly manual bake
+    second: {fileID: 2100000, guid: fce138ca603277d428651e26aab0df12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: jag manual bake
+    second: {fileID: 2100000, guid: 823ad672211d9504383ecde5e9f5ea88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: jake manua bake
+    second: {fileID: 2100000, guid: 6dd5ac1bb7ddda549be1b77fb836cbc2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lens flare
+    second: {fileID: 2100000, guid: c1e22f3e694bc6f4486c5fb5144bbb32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light beam
+    second: {fileID: 2100000, guid: ff4699a6918a92e44944e25ad1b5b420, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: london eye manual bake
+    second: {fileID: 2100000, guid: 2e8a861bfa747914eab1526a28e39c53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plant
+    second: {fileID: 2100000, guid: daeb08e2f3ac4e749aac7be61f9015e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plant pot
+    second: {fileID: 2100000, guid: 1395bab830628874885400b70d115b0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: projection 1
+    second: {fileID: 2100000, guid: ed664916ed8184743aedd2911c1f7474, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: projection 2
+    second: {fileID: 2100000, guid: a26f5c2876c877e4ebcf97acbbe12dab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: propinquity early manual bake
+    second: {fileID: 2100000, guid: 570bcc51ed7f346469aafb74de3816a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: propinquity manual bake
+    second: {fileID: 2100000, guid: 8aeb892d12d8829438fb0106c4fd2cdf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: round table
+    second: {fileID: 2100000, guid: 296ce9b4dcbbd4e449f6d19932bb45c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: scarlett manual bake
+    second: {fileID: 2100000, guid: 79439d6386ace944db0c7053ed9d5060, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: seal manual bake
+    second: {fileID: 2100000, guid: d8b2e868f960bfd41a89905aeac9098e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: simon manual bake
+    second: {fileID: 2100000, guid: f7839854182e49947a01090df1c3d1bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: skirting
+    second: {fileID: 2100000, guid: fc9ee806c5fdb8546809cda7e016711d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: squirrel manual bake
+    second: {fileID: 2100000, guid: 642a9c66ab22df34797e1f04bc9a96d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tess manual bake
+    second: {fileID: 2100000, guid: d5496bd7c05884a4fb2855febcaf7574, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tiggy manual bake
+    second: {fileID: 2100000, guid: a119e464600851743b0c769ce1d2186f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trees
+    second: {fileID: 2100000, guid: 7ffbe842f4ccd994b9d1f0aae1993b3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: weebo manual bake
+    second: {fileID: 2100000, guid: 7cfa8ba1283a09d4d99ab722b5d3ad8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: xxx
+    second: {fileID: 2100000, guid: 4a7971302b0c97b4b8fc48dd37d947b9, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

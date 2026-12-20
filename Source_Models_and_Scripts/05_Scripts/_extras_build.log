@@ -1,0 +1,20 @@
+00:01.047  blend            | Read blend: "D:\CS423期末项目资源\01_Blender\便利店_Store.blend"
+01:02.110  render           | Saved: 'D:\CS423期末项目资源\06_Preview\basket_01_门口篮筐堆.png'
+
+FBX export starting... 'D:\\CS423期末项目资源\\02_Export\\SM_FrontProps.fbx'
+export finished in 0.1100 sec.
+FRONT_FBX_ITEMS 64
+FRONT_FBX_PATH D:\CS423期末项目资源\02_Export\SM_FrontProps.fbx
+信息: 已另存为 "便利店_Store.blend"
+EXTRAS_SUMMARY_JSON {"objects": 221, "triangles": 4240}
+GUM_CHECK body (2.508, 1.492, 0.978) kids 7
+  GUM_KID PROP_GUM_01_Band (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_Code (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_CodeBar (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_Ink1 (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_Ink2 (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_Label (2.508, 1.492, 0.978)
+  GUM_KID PROP_GUM_01_Lid (2.508, 1.492, 0.978)
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit
