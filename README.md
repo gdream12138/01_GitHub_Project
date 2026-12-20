@@ -8,7 +8,6 @@ selecting objects into a backpack — and the scenes are joined by a portal acro
 - **Course:** CS423 Designing for Virtual Environments · Group3 · December 2026
 - **Group members:** Cai Fengjun (24127388) · Du Sihan (24126179) · Wang Yexiang (24126250) · Xian Yan (24125610)
 
-**Demo video:** add link here once uploaded *(placeholder — replace with the video link)*
 
 ---
 
