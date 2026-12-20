@@ -36,7 +36,7 @@ The project report (PDF) and the full run instructions are submitted together wi
 ## How to open and run
 
 1. Unity Hub → **Add** → **Add project from disk** → select the `Unity_Project/StoreGallery` folder → open with **Unity 6000.6.3f1**. The first import takes a few minutes while Unity builds the `Library` folder.
-2. Open the scene `Assets/Store/Scenes/Store.unity` (convenience store + café + street; this is the entry scene).
+2. The entry scene `Assets/Store/Scenes/Store.unity` (convenience store + café + street) opens automatically once the project finishes loading. If the editor is still on an empty scene, open `Assets/Store/Scenes/Store.unity` from the Project window.
 3. Press **Play**. Click once inside the Game view so the window receives keyboard input.
 4. Walk across the road to the portal (the doorway on the far side) to load `Assets/Gallery/Scenes/SampleScene.unity` (the gallery). Both scenes are already registered in Build Settings; the return door in the gallery leads back to the convenience store.
 
